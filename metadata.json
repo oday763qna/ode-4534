@@ -1,0 +1,7 @@
+{
+  "name": "PHANTOM SIGHT",
+  "description": "نظام استطلاع متقدم يعتمد على الذكاء الاصطناعي مع رؤية ليلية وحرارية.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
